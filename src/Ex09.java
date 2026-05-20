@@ -1,32 +1,27 @@
 void main() {
     Scanner sc = new Scanner(System.in);
 
-    IO.println("Bem-vindo ao Menu do sistema\n1 - Cadastrar usuário\n2 - Listar usuários\n3 - Atualizar usuário\n4 - Excluir usuário\n5 - Encerrar sistema");
+    IO.println("Digite uma letra referente ao conceito do aluno");
+    String letra = sc.next();
 
-    int escolha = sc.nextInt();
-
-    switch (escolha) {
-        case 1:
-            IO.println("Você escolheu cadastrar usuário");
+    switch (letra) {
+        case "A":
+            IO.println(letra + " - Aluno em estado: Excelente");
             break;
 
-        case 2:
-            IO.println("Voce escolheu listar usuarios");
+        case "B":
+            IO.println(letra + " - Aluno em estado: Bom");
             break;
 
-        case 3:
-            IO.println("Voce escolheu atualizar usuario");
+        case "C":
+            IO.println(letra + " - Aluno em estado: Regular");
             break;
 
-        case 4:
-            IO.println("Voce escolheu excluir usuario");
-            break;
-
-        case 5:
-            IO.println("Voce escolheu sair");
+        case "D":
+            IO.println(letra + " - Aluno em estado: Ruim");
             break;
 
         default:
-            IO.println("Opcao invalida");
+            IO.println("Letra invalida");
     }
 }
